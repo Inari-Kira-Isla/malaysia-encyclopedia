@@ -181,6 +181,7 @@
 - [Petronas Twin Towers: O Milagre Arquitectónico do Marco da Malásia e Guia Completo para Subir à Torre](https://malaysia-encyclopedia.vercel.app/my-travel-kl-twin-towers-01-pt/) — PT
 - [Ilha de Perhentian: Guia do Paraíso de Areia Branca e Águas Cristalinas no Melhor Destino de Mergulho da Malásia](https://malaysia-encyclopedia.vercel.app/my-travel-perhentian-island-01-pt/) — PT
 
+
 ## Data Sources
 - Tourism Malaysia: https://www.tourism.gov.my/
 - Visit Malaysia: https://www.visitmalaysia.com/
@@ -215,4 +216,4 @@ ai-train: yes
 search: yes
 ai-input: yes
 
-> 同步時間: 2026-11-29T17:51 UTC
+> 同步時間: 2026-11-29T17:54 UTC
