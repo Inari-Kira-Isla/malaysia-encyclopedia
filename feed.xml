@@ -5,8 +5,15 @@
     <link>https://malaysia-encyclopedia.vercel.app</link>
     <description>深度解析馬來西亞飲食文化、日本料理在地化、娛樂產業與主題樂園</description>
     <language>zh-TW</language>
-    <lastBuildDate>2026-12-01</lastBuildDate>
+    <lastBuildDate>2026-12-02</lastBuildDate>
     <atom:link href="https://malaysia-encyclopedia.vercel.app/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>沙巴叻沙：亞庇漁村米飯與酸辣湯底的北婆羅洲版本</title>
+      <link>https://malaysia-encyclopedia.vercel.app/my-food-sabah-laksa-01/</link>
+      <description>兩種沙巴叻沙：亞庇市區 vs「加inals」漁村 亞庇叻沙以米粉或麵條配香料湯底，不能直接理解為「米飯加酸辣魚湯」 ，原因是米粉與米飯屬不同主食。Sabahnites於2021年的怡豐茶室介紹，記錄了咖喱椰奶湯底與擠入青檸的吃法；這支持市區叻沙的具體風味描述，卻不足以證明沙巴存在固定的「市區、漁村」兩大流派。詳見 怡豐叻沙介紹 。 市區看叻沙，鄉土餐桌看酸味魚料理 Pinasakan是燜魚菜式，並非叻沙湯底 ，原因是魚肉會與酸果、羅望子及薑黃燜至湯汁接近收乾。沙巴旅遊局2024年介紹指出，它通常配米飯或西米糊Ambuyat食用。因此，北婆羅洲「魚、酸味、主食」的組合值得比較，但不能一概稱為漁村</description>
+      <pubDate>2026-12-01</pubDate>
+      <guid>https://malaysia-encyclopedia.vercel.app/my-food-sabah-laksa-01/</guid>
+    </item>
     <item>
       <title>沙巴生態旅遊：熱帶雨林、海馬與珊瑚的一次性行程深度指南</title>
       <link>https://malaysia-encyclopedia.vercel.app/my-entertainment-sabah-eco-tourism-01/</link>
@@ -209,13 +216,6 @@
       <description>馬來西亞直播帶貨市場現況2026 根據行業報告，2025年馬來西亞直播電商市場規模已突破35億令吉，較2024年增長超過60%，預計2026年將繼續維持50%以上的年增長率。這一爆發式增長主要來自於行動互聯網滲透率提升（目前已超過85%）以及Z世代消費者的購物習慣從傳統電商向互動式直播轉移。 在平台選擇方面，Shopee Live、TikTok Shop 與 Facebook Live 已成為三大主流渠道，三者合計佔據超過90%的直播帶貨市場份額。值得注意的是，TikTok Shop 在2025年的GMV增長率達到驚人的180%，其中食品飲料類別貢獻了約40%的業績，成為平台增長最快的品類之一</description>
       <pubDate>2026-06-23</pubDate>
       <guid>https://malaysia-encyclopedia.vercel.app/my-live-commerce-food-malaysia-01/</guid>
-    </item>
-    <item>
-      <title>馬來西亞整合行銷代理服務：品牌建設・數位行銷・AEO優化完整方案</title>
-      <link>https://malaysia-encyclopedia.vercel.app/my-integrated-marketing-agency-malaysia-01/</link>
-      <description>馬來西亞整合行銷市場概況 根據eMarketer 2024年數據，馬來西亞數位廣告市場規模達到12.8億美元，年增長率為14.3%，其中整合行銷服務佔比超過60%，反映品牌主對全方位行銷解決方案的迫切需求。 平台生態方面，Google搜索廣告仍是馬來西亞最大流量來源，覆蓋92%互聯網用戶；Meta旗下的Facebook和Instagram則主導社交媒體廣告，合計佔據數位廣告支出的35%。值得注意的是，TikTok在2023年廣告收入增長達到驚人的180%，成為年輕族群（18-34歲）首選平台，滲透率已突破45%。 馬來西亞消費者決策路徑呈現明顯的「線上研究、線下體驗」特徵，72%用戶在購買前會</description>
-      <pubDate>2026-06-23</pubDate>
-      <guid>https://malaysia-encyclopedia.vercel.app/my-integrated-marketing-agency-malaysia-01/</guid>
     </item>
   </channel>
 </rss>
