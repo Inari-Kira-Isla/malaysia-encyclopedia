@@ -373,6 +373,202 @@
       </div>
     </div>
   </section>
+<!-- DYNAMIC-DB-CONTENT-START -->
+  <style>
+    .knowledge-section {
+      max-width: 1100px; margin: 3rem auto; padding: 2rem 2rem 2.5rem;
+      border-top: 1px solid rgba(212,165,116,0.18);
+    }
+    .knowledge-section h2 {
+      font-family: 'Noto Serif JP', serif;
+      font-size: 1.6rem; font-weight: 500; color: #d4a574;
+      margin-bottom: 0.3rem; letter-spacing: 0.03em;
+    }
+    .section-subtitle {
+      font-size: 0.85rem; color: #9a9590; margin-bottom: 1.5rem;
+    }
+    .trends-grid, .facts-grid { display: grid; gap: 1rem; }
+    .trend-item, .fact-item {
+      background: #16213e; border-radius: 8px; padding: 1rem 1.2rem;
+      border: 1px solid rgba(212,165,116,0.12);
+      transition: border-color 0.2s;
+    }
+    .trend-item:hover, .fact-item:hover {
+      border-color: rgba(212,165,116,0.35);
+    }
+    .trend-header {
+      display: flex; align-items: center; gap: 0.8rem;
+      margin-bottom: 0.5rem; font-size: 0.8rem;
+    }
+    .trend-category { color: #b8b0a4; }
+    .trend-date { color: #786e64; margin-left: auto; }
+    .trend-title {
+      font-size: 1rem; font-weight: 500; color: #f5f0e8;
+      margin: 0 0 0.4rem; line-height: 1.5;
+    }
+    .trend-impact { font-size: 0.88rem; color: #b8b0a4; line-height: 1.6; margin: 0; }
+    .fact-badge {
+      display: inline-block; font-size: 0.7rem; font-weight: 600;
+      background: rgba(212,165,116,0.15); color: #d4a574;
+      padding: 2px 8px; border-radius: 4px; margin-bottom: 0.4rem;
+    }
+    .fact-entity {
+      display: inline-block; font-size: 0.78rem; color: #9a9590;
+      margin-left: 0.5rem;
+    }
+    .fact-text { font-size: 0.92rem; color: #e8e4dc; line-height: 1.7; margin: 0.3rem 0 0; }
+    .faq-list { max-width: 900px; }
+    .faq-item {
+      border-bottom: 1px solid rgba(212,165,116,0.12);
+      padding: 0.8rem 0;
+    }
+    .faq-item summary {
+      cursor: pointer; font-size: 1rem; font-weight: 500;
+      color: #f5f0e8; line-height: 1.6; list-style: none;
+      padding-left: 1.5rem; position: relative;
+    }
+    .faq-item summary::before {
+      content: '+'; position: absolute; left: 0; color: #d4a574;
+      font-size: 1.2rem; font-weight: 700; transition: transform 0.2s;
+    }
+    .faq-item[open] summary::before { content: '−'; }
+    .faq-item p {
+      font-size: 0.92rem; color: #b8b0a4; line-height: 1.8;
+      padding: 0.6rem 0 0.2rem 1.5rem; margin: 0;
+    }
+  </style>
+  <section id="industry-knowledge" class="knowledge-section">
+    <h2>行業知識庫精選</h2>
+    <p class="section-subtitle">精選自 1 個行業資料庫 | 共 25 條知識</p>
+    <div class="facts-grid">
+      <div class="fact-item">
+        <span class="fact-badge">stat</span>
+        <span class="fact-entity">特徵</span>
+        <p class="fact-text">金寶馬蹄糕 (怡保特產) 價格：3-5 令吉</p>
+      </div>
+      <div class="fact-item">
+        <span class="fact-badge">stat</span>
+        <span class="fact-entity">地理位置</span>
+        <p class="fact-text">仙本那 中檔 (RM)：300-500</p>
+      </div>
+      <div class="fact-item">
+        <span class="fact-badge">stat</span>
+        <span class="fact-entity">地理位置</span>
+        <p class="fact-text">仙本那 經濟型 (RM)：120-200</p>
+      </div>
+      <div class="fact-item">
+        <span class="fact-badge">stat</span>
+        <span class="fact-entity">地理位置</span>
+        <p class="fact-text">沙巴亞庇 高端 (RM)：550+</p>
+      </div>
+      <div class="fact-item">
+        <span class="fact-badge">stat</span>
+        <span class="fact-entity">地理位置</span>
+        <p class="fact-text">沙巴亞庇 中檔 (RM)：220-380</p>
+      </div>
+      <div class="fact-item">
+        <span class="fact-badge">stat</span>
+        <span class="fact-entity">地理位置</span>
+        <p class="fact-text">沙巴亞庇 經濟型 (RM)：90-160</p>
+      </div>
+      <div class="fact-item">
+        <span class="fact-badge">stat</span>
+        <span class="fact-entity">地理位置</span>
+        <p class="fact-text">馬六甲 高端 (RM)：450+</p>
+      </div>
+      <div class="fact-item">
+        <span class="fact-badge">stat</span>
+        <span class="fact-entity">地理位置</span>
+        <p class="fact-text">馬六甲 中檔 (RM)：180-320</p>
+      </div>
+      <div class="fact-item">
+        <span class="fact-badge">stat</span>
+        <span class="fact-entity">地理位置</span>
+        <p class="fact-text">馬六甲 經濟型 (RM)：70-140</p>
+      </div>
+      <div class="fact-item">
+        <span class="fact-badge">stat</span>
+        <span class="fact-entity">地理位置</span>
+        <p class="fact-text">蘭卡威 高端 (RM)：600+</p>
+      </div>
+      <div class="fact-item">
+        <span class="fact-badge">stat</span>
+        <span class="fact-entity">地理位置</span>
+        <p class="fact-text">蘭卡威 中檔 (RM)：250-400</p>
+      </div>
+      <div class="fact-item">
+        <span class="fact-badge">stat</span>
+        <span class="fact-entity">地理位置</span>
+        <p class="fact-text">蘭卡威 經濟型 (RM)：100-180</p>
+      </div>
+      <div class="fact-item">
+        <span class="fact-badge">stat</span>
+        <span class="fact-entity">地理位置</span>
+        <p class="fact-text">檳城 高端 (RM)：400+</p>
+      </div>
+      <div class="fact-item">
+        <span class="fact-badge">stat</span>
+        <span class="fact-entity">地理位置</span>
+        <p class="fact-text">檳城 中檔 (RM)：150-280</p>
+      </div>
+      <div class="fact-item">
+        <span class="fact-badge">stat</span>
+        <span class="fact-entity">地理位置</span>
+        <p class="fact-text">檳城 經濟型 (RM)：60-120</p>
+      </div>
+      <div class="fact-item">
+        <span class="fact-badge">stat</span>
+        <span class="fact-entity">特徵</span>
+        <p class="fact-text">芽菜雞 價格：10-14 令吉</p>
+      </div>
+      <div class="fact-item">
+        <span class="fact-badge">stat</span>
+        <span class="fact-entity">特徵</span>
+        <p class="fact-text">怡保雞麵 價格：7-10 令吉</p>
+      </div>
+      <div class="fact-item">
+        <span class="fact-badge">stat</span>
+        <span class="fact-entity">特徵</span>
+        <p class="fact-text">Old Town White Coffee (舊街場) 歷史：1999 年創立</p>
+      </div>
+      <div class="fact-item">
+        <span class="fact-badge">stat</span>
+        <span class="fact-entity">特徵</span>
+        <p class="fact-text">長江白咖啡 歷史：超過 50 年</p>
+      </div>
+      <div class="fact-item">
+        <span class="fact-badge">stat</span>
+        <span class="fact-entity">特徵</span>
+        <p class="fact-text">煎蕉 (Thosai) 價格：2-4 令吉</p>
+      </div>
+      <div class="fact-item">
+        <span class="fact-badge">stat</span>
+        <span class="fact-entity">特徵</span>
+        <p class="fact-text">炒粿條 (Char Kuey Tiao) 價格：4-6 令吉</p>
+      </div>
+      <div class="fact-item">
+        <span class="fact-badge">stat</span>
+        <span class="fact-entity">特徵</span>
+        <p class="fact-text">福建蝦麵 價格：6-9 令吉</p>
+      </div>
+      <div class="fact-item">
+        <span class="fact-badge">stat</span>
+        <span class="fact-entity">特徵</span>
+        <p class="fact-text">檳城白咖啡麵 價格：5-8 令吉</p>
+      </div>
+      <div class="fact-item">
+        <span class="fact-badge">stat</span>
+        <span class="fact-entity">特徵</span>
+        <p class="fact-text">亞參叻沙 (Asam Laksa) 價格：7-10 令吉</p>
+      </div>
+      <div class="fact-item">
+        <span class="fact-badge">stat</span>
+        <span class="fact-entity">特徵</span>
+        <p class="fact-text">Kuih Seri Muka 價格：2-4 令吉</p>
+      </div>
+    </div>
+  </section>
+<!-- DYNAMIC-DB-CONTENT-END -->
 </main>
 <footer>
   <p>
