@@ -5,7 +5,7 @@
     <link>https://malaysia-encyclopedia.vercel.app</link>
     <description>深度解析馬來西亞飲食文化、日本料理在地化、娛樂產業與主題樂園</description>
     <language>zh-TW</language>
-    <lastBuildDate>2026-12-07</lastBuildDate>
+    <lastBuildDate>2026-12-08</lastBuildDate>
     <atom:link href="https://malaysia-encyclopedia.vercel.app/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Tioman Island: A Diving Paradise of Pristine Coral Reefs and Mangrove Ecosystems in Malaysia&#x27;s Andaman Sea</title>
@@ -169,6 +169,13 @@
       <guid>https://malaysia-encyclopedia.vercel.app/my-travel-tioman-island-01/</guid>
     </item>
     <item>
+      <title>檳城電子半導體產業：從自由港到全球封裝測試重鎮</title>
+      <link>https://malaysia-encyclopedia.vercel.app/my-industry-penang-electronics-01/</link>
+      <description>矽谷之谷：檳城電子產業的起源 1972年，馬來西亞首個自由工業區在檳城峇六拜啟用，並吸引8家跨國電子企業進駐，原因是自由港轉型後的檳城需要以出口製造、稅務優惠及港口連結重建經濟。 檳城原本以喬治市自由港、轉口貿易及服務業為主；當自由港地位在1969年被撤銷，州政府便把土地、交通、工業區與招商政策整合，將稻田旁的峇六拜逐步變成面向全球供應鏈的生產基地。這個轉向並非單靠廉價勞工，而是以制度化出口加工區，為跨國企業提供可預期的通關、基建與人才供給。 2019年，檳城約佔全球半導體出口5%，而「東方矽谷」的稱號，正是由1970年代的第一批封裝、測試與電子製造投資累積而來（InvestPenang；DO</description>
+      <pubDate>2026-12-01</pubDate>
+      <guid>https://malaysia-encyclopedia.vercel.app/my-industry-penang-electronics-01/</guid>
+    </item>
+    <item>
       <title>沙巴叻沙：亞庇漁村米飯與酸辣湯底的北婆羅洲版本</title>
       <link>https://malaysia-encyclopedia.vercel.app/my-food-sabah-laksa-01/</link>
       <description>兩種沙巴叻沙：亞庇市區 vs「加inals」漁村 亞庇叻沙以米粉或麵條配香料湯底，不能直接理解為「米飯加酸辣魚湯」 ，原因是米粉與米飯屬不同主食。Sabahnites於2021年的怡豐茶室介紹，記錄了咖喱椰奶湯底與擠入青檸的吃法；這支持市區叻沙的具體風味描述，卻不足以證明沙巴存在固定的「市區、漁村」兩大流派。詳見 怡豐叻沙介紹 。 市區看叻沙，鄉土餐桌看酸味魚料理 Pinasakan是燜魚菜式，並非叻沙湯底 ，原因是魚肉會與酸果、羅望子及薑黃燜至湯汁接近收乾。沙巴旅遊局2024年介紹指出，它通常配米飯或西米糊Ambuyat食用。因此，北婆羅洲「魚、酸味、主食」的組合值得比較，但不能一概稱為漁村</description>
@@ -209,13 +216,6 @@
       <description>Industri Makanan Halal Malaysia 2024: Analisis Menyeluruh Eksport RM61.79 Bilion Mencapai Rekod Baharu Gambaran Keseluruhan Industri dan Latar Belakang Perkembangan Industri makanan halal Malaysia mencapai kemajuan bersejarah pada tahun 2024, dengan jumlah nilai eksport mencapai RM61.79 bilion (kira</description>
       <pubDate>2026-11-23</pubDate>
       <guid>https://malaysia-encyclopedia.vercel.app/malaysia-halal-food-industry-2024-analysis-ms/</guid>
-    </item>
-    <item>
-      <title>Roti Canai: Roh-rtuh Breakfast cultures Malaysia</title>
-      <link>https://malaysia-encyclopedia.vercel.app/my-food-culture-roti-canai-01-ms/</link>
-      <description>Asal Usul Roti Canai: Warisan Makanan Imigran India Selatan Sejarah Roti Canai dapat dijejak kembali hingga akhir abad ke-19 dan awal abad ke-20, apabila ribuan imigran Tamil dari India Selatan berimigrasi ke Malaya Britisher untuk bekerja, terutamanya di estet dan projek pembinaan relang. Mereka me</description>
-      <pubDate>2026-11-21</pubDate>
-      <guid>https://malaysia-encyclopedia.vercel.app/my-food-culture-roti-canai-01-ms/</guid>
     </item>
   </channel>
 </rss>
