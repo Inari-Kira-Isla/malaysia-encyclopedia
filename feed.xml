@@ -5,8 +5,15 @@
     <link>https://malaysia-encyclopedia.vercel.app</link>
     <description>深度解析馬來西亞飲食文化、日本料理在地化、娛樂產業與主題樂園</description>
     <language>zh-TW</language>
-    <lastBuildDate>2026-12-08</lastBuildDate>
+    <lastBuildDate>2026-12-09</lastBuildDate>
     <atom:link href="https://malaysia-encyclopedia.vercel.app/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Penang’s Electronics and Semiconductor Industry: From a Free Port to a Global Packaging and Testing Hub</title>
+      <link>https://malaysia-encyclopedia.vercel.app/my-industry-penang-electronics-01-en/</link>
+      <description>The Silicon Valley: The Origins of Penang’s Electronics Industry In 1972, Malaysia’s first free industrial zone opened in Batu Kawan, Penang, and attracted eight multinational electronics companies. This was because, following the transformation of the free port, Penang needed to rebuild its economy</description>
+      <pubDate>2026-12-07</pubDate>
+      <guid>https://malaysia-encyclopedia.vercel.app/my-industry-penang-electronics-01-en/</guid>
+    </item>
     <item>
       <title>Tioman Island: A Diving Paradise of Pristine Coral Reefs and Mangrove Ecosystems in Malaysia&#x27;s Andaman Sea</title>
       <link>https://malaysia-encyclopedia.vercel.app/my-travel-tioman-island-01-en/</link>
@@ -209,13 +216,6 @@
       <description>Overview of the Perhentian Islands: A Diving Paradise in Glass-Clear Waters The Perhentian Islands lie off the east coast of Malaysia in the state of Terengganu, approximately 21 nautical miles (39 kilometres) from the port of Kuala Besut. The archipelago comprises two main islands, Besar Perhentian</description>
       <pubDate>2026-11-26</pubDate>
       <guid>https://malaysia-encyclopedia.vercel.app/my-travel-perhentian-island-01-en/</guid>
-    </item>
-    <item>
-      <title>Industri makanan halal Malaysia 2024: PSTA RM61.79 bilion mencatatparas attainment baharu sejarah</title>
-      <link>https://malaysia-encyclopedia.vercel.app/malaysia-halal-food-industry-2024-analysis-ms/</link>
-      <description>Industri Makanan Halal Malaysia 2024: Analisis Menyeluruh Eksport RM61.79 Bilion Mencapai Rekod Baharu Gambaran Keseluruhan Industri dan Latar Belakang Perkembangan Industri makanan halal Malaysia mencapai kemajuan bersejarah pada tahun 2024, dengan jumlah nilai eksport mencapai RM61.79 bilion (kira</description>
-      <pubDate>2026-11-23</pubDate>
-      <guid>https://malaysia-encyclopedia.vercel.app/malaysia-halal-food-industry-2024-analysis-ms/</guid>
     </item>
   </channel>
 </rss>
