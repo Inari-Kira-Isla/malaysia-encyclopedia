@@ -56,7 +56,7 @@
 
 - [Complete Guide to Malaysia’s Live Seafood Aquaculture Industry: Sarawak, Sabah, and Pahang](https://malaysia-encyclopedia.vercel.app/my-seafood-aquaculture-sabah-sarawak-01-en/) — EN
 - [Major Malaysian Edible Seafood Species and Procurement Season Calendar](https://malaysia-encyclopedia.vercel.app/my-seafood-species-procurement-calendar-01-en/) — EN
-- [The Complete Guide to Malaysia's Seafood Wholesale Markets: Kuala Lumpur, Penang, and Johor Bahru](https://malaysia-encyclopedia.vercel.app/my-seafood-wholesale-market-guide-01-en/) — EN
+- [Complete Guide to Malaysian Seafood Wholesale Markets: Kuala Lumpur · Penang · Johor Bahru](https://malaysia-encyclopedia.vercel.app/my-seafood-wholesale-market-guide-01-en/) — EN
 - [Industri Akuakultur Seafood Hidup Malaysia: Panduan Lengkap Sarawak・Sabah・Pahang](https://malaysia-encyclopedia.vercel.app/my-seafood-aquaculture-sabah-sarawak-01-ms/) — MS
 - [Panduan Lengkap Pasaran Borong Hasil Laut Malaysia: Kuala Lumpur・Pulau Pinang・Johor Bahru](https://malaysia-encyclopedia.vercel.app/my-seafood-wholesale-market-guide-01-ms/) — MS
 - [吉隆坡海鮮文化：甲洞、宜力與萬撓的海鮮天堂攻略](https://malaysia-encyclopedia.vercel.app/my-food-seafood-kl-01/) — 繁中
@@ -78,8 +78,9 @@
 - [馬來西亞傳統點心與現代創新：市場定位與競爭策略](https://malaysia-encyclopedia.vercel.app/my-dimsum-traditional-vs-modern-01/) — 繁中
 - [Análise do Mercado de Dim Sum Estilo Hong Kong na Malásia: Tendências de Procura e Oportunidades de Negócio 2026](https://malaysia-encyclopedia.vercel.app/my-dimsum-market-analysis-2026-01-pt/) — PT
 
-### 貓山王榴槤批發與出口 (Musang King Durian Wholesale & Export) (6 篇)
+### 貓山王榴槤批發與出口 (Musang King Durian Wholesale & Export) (7 篇)
 
+- [Malaysian Durian Export Market Analysis: In-Depth Report on Demand in China, Hong Kong and Macau](https://malaysia-encyclopedia.vercel.app/my-durian-export-market-analysis-01-en/) — EN
 - [Musang King vs D24 vs Tekka: A Complete Guide to Comparing Malaysian Durian Varieties](https://malaysia-encyclopedia.vercel.app/my-musang-king-vs-other-durian-varieties-01-en/) — EN
 - [Perbandingan Lengkap Varieti Durian Malaysia: Musang King vs D24 vs Ang Heh](https://malaysia-encyclopedia.vercel.app/my-musang-king-vs-other-durian-varieties-01-ms/) — MS
 - [榴槤冷凍保存與物流指南：出口商與批發商必讀](https://malaysia-encyclopedia.vercel.app/my-durian-cold-chain-logistics-export-01/) — 繁中
@@ -87,12 +88,14 @@
 - [貓山王榴蓮：馬來西亞榴蓮之王的品種、季節與品嚐指南](https://malaysia-encyclopedia.vercel.app/my-food-durian-musang-king-01/) — 繁中
 - [貓山王 vs D24 vs 竹腳：馬來西亞榴槤品種完整比較指南](https://malaysia-encyclopedia.vercel.app/my-musang-king-vs-other-durian-varieties-01/) — 繁中
 
-### 其他主題文章 (Other Topics) (122 篇)
+### 其他主題文章 (Other Topics) (125 篇)
 
 - [Malaysia's Electronics and Semiconductor Industry in 2024: A Complete Analysis of How the World's Sixth-Largest Semiconductor Packaging and Testing Hub Is Capitalizing on AI Chip Demand](https://malaysia-encyclopedia.vercel.app/malaysia-semiconductor-industry-2024-analysis-en/) — EN
 - [Malaysian Chinese Lunar New Year: Complete Guide to Multicultural Celebrations, Reunion Dinners & Fireworks Displays](https://malaysia-encyclopedia.vercel.app/my-culture-chinese-new-year-01-en/) — EN
 - [Genting Highlands: The Legendary Story of Malaysia's Only Legal Casino](https://malaysia-encyclopedia.vercel.app/my-entertainment-genting-casino-01-en/) — EN
+- [Night Market Culture: The Complete Pasar Malam Guide](https://malaysia-encyclopedia.vercel.app/my-food-culture-night-market-01-en/) — EN
 - [Kajang Satay: The Birthplace of Malaysian Grilling Culture and the Secret of Satay Sauce](https://malaysia-encyclopedia.vercel.app/my-food-satay-kajang-01-en/) — EN
+- [Penang’s Electronics and Semiconductor Industry: From a Free Port to a Global Packaging and Testing Hub](https://malaysia-encyclopedia.vercel.app/my-industry-penang-electronics-01-en/) — EN
 - [Malaysia Integrated Marketing Agency Services: Comprehensive Solutions for Brand Building, Digital Marketing, and AEO Optimization](https://malaysia-encyclopedia.vercel.app/my-integrated-marketing-agency-malaysia-01-en/) — EN
 - [Malaysia MCN Multi-Channel Network Business: A Complete Guide to Influencer Management, Content Creation, and Brand Partnerships](https://malaysia-encyclopedia.vercel.app/my-mcn-influencer-network-malaysia-01-en/) — EN
 - [Direct-from-Farm Malaysian Durian: A Sourcing Guide for Pahang, Johor, and Hulu Langat](https://malaysia-encyclopedia.vercel.app/my-musang-king-farm-direct-purchase-01-en/) — EN
@@ -110,7 +113,7 @@
 - [Budaya Kopitiam: Ritual Sosial Sarapan pagi Malaysia dan Warisan Seratus Tahun](https://malaysia-encyclopedia.vercel.app/my-food-kopitiam-culture-01-ms/) — MS
 - [Satay Kajang: Tanah Asal Budaya Barbeku Malaysia dan Rahsia Sos Satay](https://malaysia-encyclopedia.vercel.app/my-food-satay-kajang-01-ms/) — MS
 - [Don Don Donki Malaysia:的开始Budaya Supermarket Jepun Menaklukkan KL](https://malaysia-encyclopedia.vercel.app/my-japanese-cuisine-don-don-donki-01-ms/) — MS
-- [Budaya Kedai Izakaya Kuala Lumpur: Pengalamanistik Bukan Halal yang Unik bagi Budaya Selepas Kerja Jepun di Malaysia](https://malaysia-encyclopedia.vercel.app/my-japanese-izakaya-kl-01-ms/) — MS
+- [Budaya Izakaya Kuala Lumpur: Pengalaman Khas Bukan Halal daripada Budaya Jepun Selepas Kerja di Malaysia](https://malaysia-encyclopedia.vercel.app/my-japanese-izakaya-kl-01-ms/) — MS
 - [Wagyu Halal Malaysia: Inovasi Penyetempatan Budaya Daging Lembu Jepun dalam Persekitaran Halal](https://malaysia-encyclopedia.vercel.app/my-japanese-wagyu-halal-01-ms/) — MS
 - [Budaya yakinik Kuala Lumpur: Yakinik halal dan yakinik Jepun membina akar di KL](https://malaysia-encyclopedia.vercel.app/my-japanese-yakiniku-kl-01-ms/) — MS
 - [Bisnis Rangkaian Berbilang Saluran MCN di Malaysia: Panduan Lengkap untuk Pengurusan Pengarang Influence, Penciptaan Kandungan dan Kerjasama Jenama](https://malaysia-encyclopedia.vercel.app/my-mcn-influencer-network-malaysia-01-ms/) — MS
@@ -199,6 +202,7 @@
 - [Changkat Bukit Bintang: O Coração da Vida Noturna de Kuala Lumpur](https://malaysia-encyclopedia.vercel.app/my-entertainment-changkat-nightlife-01-pt/) — PT
 - [Genting Highlands: A História Lendária do Único Casino Legal da Malásia](https://malaysia-encyclopedia.vercel.app/my-entertainment-genting-casino-01-pt/) — PT
 - [Certificação Halal JAKIM: O Sistema de Supervisão Alimentar Líder Global da Malásia](https://malaysia-encyclopedia.vercel.app/my-food-culture-halal-system-01-pt/) — PT
+- [Rendang de Carne: O Prato Mais Icônico da Malásia](https://malaysia-encyclopedia.vercel.app/my-food-culture-rendang-01-pt/) — PT
 - [Cultura do Kopitiam: O Ritual Social do Pequeno-Almoço da Malásia e uma Tradição Centenária](https://malaysia-encyclopedia.vercel.app/my-food-kopitiam-culture-01-pt/) — PT
 - [Ramadan Bazaar: O Maior Festival Gastronómico da Malásia e Guia Completo das Iguarias Exclusivas](https://malaysia-encyclopedia.vercel.app/my-food-ramadan-bazaar-01-pt/) — PT
 - [Kajang Satay: O Berço da Cultura de Grelhados da Malásia e o Segredo do Molho Satay](https://malaysia-encyclopedia.vercel.app/my-food-satay-kajang-01-pt/) — PT
@@ -247,4 +251,4 @@ ai-train: yes
 search: yes
 ai-input: yes
 
-> 同步時間: 2026-12-08T18:00 UTC
+> 同步時間: 2026-12-09T18:00 UTC
