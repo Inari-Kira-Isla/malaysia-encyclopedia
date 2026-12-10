@@ -5,8 +5,15 @@
     <link>https://malaysia-encyclopedia.vercel.app</link>
     <description>深度解析馬來西亞飲食文化、日本料理在地化、娛樂產業與主題樂園</description>
     <language>zh-TW</language>
-    <lastBuildDate>2026-12-09</lastBuildDate>
+    <lastBuildDate>2026-12-10</lastBuildDate>
     <atom:link href="https://malaysia-encyclopedia.vercel.app/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Penang’s Electronics and Semiconductor Industry: From a Free Port to a Global Packaging and Testing Hub</title>
+      <link>https://malaysia-encyclopedia.vercel.app/my-industry-penang-electronics-01-en/</link>
+      <description>The Silicon Valley: The Origins of Penang’s Electronics Industry In 1972, Malaysia’s first free industrial zone opened in Batu Kawan, Penang, and attracted eight multinational electronics companies. This was because, following the transformation of the free port, Penang needed to rebuild its economy</description>
+      <pubDate>2026-12-07</pubDate>
+      <guid>https://malaysia-encyclopedia.vercel.app/my-industry-penang-electronics-01-en/</guid>
+    </item>
     <item>
       <title>Penang’s Electronics and Semiconductor Industry: From a Free Port to a Global Packaging and Testing Hub</title>
       <link>https://malaysia-encyclopedia.vercel.app/my-industry-penang-electronics-01-en/</link>
@@ -176,6 +183,13 @@
       <guid>https://malaysia-encyclopedia.vercel.app/my-travel-tioman-island-01/</guid>
     </item>
     <item>
+      <title>馬來西亞港口與物流樞紐：巴生港、丹戎不羅與走廊帶的競逐</title>
+      <link>https://malaysia-encyclopedia.vercel.app/my-industry-port-logistics-01/</link>
+      <description>港口版圖：三大港口的分工 2023年，巴生港處理1,406萬TEU貨櫃及1.299億噸貨物，成為馬來西亞最大綜合港口，原因是其背靠巴生谷消費市場、製造業與全國最密集的公路鐵路網。 位於馬六甲海峽中段的巴生港，並非單一碼頭，而是西港與北港共同構成的雙核心體系：前者承接遠洋貨櫃、轉運及大型船公司航線，後者較貼近本地進出口、汽車、散雜貨與倉儲需求。對首次進入馬來西亞市場的品牌而言，巴生港通常是覆蓋吉隆坡、雪蘭莪及中馬半島的預設入口。（Port Klang Authority，2023） 丹戎不羅港2023年處理1,048萬TEU，約相當於馬來西亞貨櫃總量2,820萬TEU的三分之一以上，原因是它位於</description>
+      <pubDate>2026-12-02</pubDate>
+      <guid>https://malaysia-encyclopedia.vercel.app/my-industry-port-logistics-01/</guid>
+    </item>
+    <item>
       <title>檳城電子半導體產業：從自由港到全球封裝測試重鎮</title>
       <link>https://malaysia-encyclopedia.vercel.app/my-industry-penang-electronics-01/</link>
       <description>矽谷之谷：檳城電子產業的起源 1972年，馬來西亞首個自由工業區在檳城峇六拜啟用，並吸引8家跨國電子企業進駐，原因是自由港轉型後的檳城需要以出口製造、稅務優惠及港口連結重建經濟。 檳城原本以喬治市自由港、轉口貿易及服務業為主；當自由港地位在1969年被撤銷，州政府便把土地、交通、工業區與招商政策整合，將稻田旁的峇六拜逐步變成面向全球供應鏈的生產基地。這個轉向並非單靠廉價勞工，而是以制度化出口加工區，為跨國企業提供可預期的通關、基建與人才供給。 2019年，檳城約佔全球半導體出口5%，而「東方矽谷」的稱號，正是由1970年代的第一批封裝、測試與電子製造投資累積而來（InvestPenang；DO</description>
@@ -201,20 +215,6 @@
       <link>https://malaysia-encyclopedia.vercel.app/my-travel-perhentian-island-01-en/</link>
       <description>Perhentian Islands Overview: A Diving Paradise with Crystal-Clear Waters The Perhentian Islands lie off the coast of Terengganu on Malaysia’s east coast, approximately 21 nautical miles (39 kilometres) from the port of Kuala Besut. The archipelago consists of two main islands, Perhentian Besar and P</description>
       <pubDate>2026-11-29</pubDate>
-      <guid>https://malaysia-encyclopedia.vercel.app/my-travel-perhentian-island-01-en/</guid>
-    </item>
-    <item>
-      <title>Cameron Highlands: The Ultimate Guide to Malaysian Tea Plantations, Strawberry Farms, and Highland Summer Escapes</title>
-      <link>https://malaysia-encyclopedia.vercel.app/my-travel-cameron-highlands-01-en/</link>
-      <description>Cameron Highlands Overview: Malaysia’s Largest Highland Resort Area Cameron Highlands is located in central Pahang, Malaysia, and is the country’s largest highland retreat. Situated at elevations of 1,000 to 1,600 meters, it enjoys year-round temperatures of 15 to 25°C, with daytime highs generally </description>
-      <pubDate>2026-11-29</pubDate>
-      <guid>https://malaysia-encyclopedia.vercel.app/my-travel-cameron-highlands-01-en/</guid>
-    </item>
-    <item>
-      <title>Perhentian Islands: A Guide to the Clear Waters and White Sands of Malaysia&#x27;s Most Beautiful Diving Destination</title>
-      <link>https://malaysia-encyclopedia.vercel.app/my-travel-perhentian-island-01-en/</link>
-      <description>Overview of the Perhentian Islands: A Diving Paradise in Glass-Clear Waters The Perhentian Islands lie off the east coast of Malaysia in the state of Terengganu, approximately 21 nautical miles (39 kilometres) from the port of Kuala Besut. The archipelago comprises two main islands, Besar Perhentian</description>
-      <pubDate>2026-11-26</pubDate>
       <guid>https://malaysia-encyclopedia.vercel.app/my-travel-perhentian-island-01-en/</guid>
     </item>
   </channel>
