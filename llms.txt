@@ -52,12 +52,13 @@
 
 > 全部文章 URL（B2B 主題叢優先，EN/MS 版本在前 —— 英文查詢為主要引用場景）
 
-### 馬來西亞海產批發與採購 (Seafood Wholesale & Procurement) (11 篇)
+### 馬來西亞海產批發與採購 (Seafood Wholesale & Procurement) (12 篇)
 
 - [Complete Guide to Malaysia’s Live Seafood Aquaculture Industry: Sarawak, Sabah, and Pahang](https://malaysia-encyclopedia.vercel.app/my-seafood-aquaculture-sabah-sarawak-01-en/) — EN
 - [Major Malaysian Edible Seafood Species and Procurement Season Calendar](https://malaysia-encyclopedia.vercel.app/my-seafood-species-procurement-calendar-01-en/) — EN
-- [The Complete Guide to Malaysia's Seafood Wholesale Markets: Kuala Lumpur, Penang, and Johor Bahru](https://malaysia-encyclopedia.vercel.app/my-seafood-wholesale-market-guide-01-en/) — EN
+- [Complete Guide to Malaysian Seafood Wholesale Markets: Kuala Lumpur · Penang · Johor Bahru](https://malaysia-encyclopedia.vercel.app/my-seafood-wholesale-market-guide-01-en/) — EN
 - [Industri Akuakultur Seafood Hidup Malaysia: Panduan Lengkap Sarawak・Sabah・Pahang](https://malaysia-encyclopedia.vercel.app/my-seafood-aquaculture-sabah-sarawak-01-ms/) — MS
+- [Jenis Utama Hasil Laut yang Dimakan dan Kalender Musim Perolehan di Malaysia](https://malaysia-encyclopedia.vercel.app/my-seafood-species-procurement-calendar-01-ms/) — MS
 - [Panduan Lengkap Pasaran Borong Hasil Laut Malaysia: Kuala Lumpur・Pulau Pinang・Johor Bahru](https://malaysia-encyclopedia.vercel.app/my-seafood-wholesale-market-guide-01-ms/) — MS
 - [吉隆坡海鮮文化：甲洞、宜力與萬撓的海鮮天堂攻略](https://malaysia-encyclopedia.vercel.app/my-food-seafood-kl-01/) — 繁中
 - [馬來西亞餐廳海鮮食材採購指南：本地供應商 vs 進口比較](https://malaysia-encyclopedia.vercel.app/my-restaurant-seafood-procurement-guide-01/) — 繁中
@@ -76,7 +77,7 @@
 - [馬來西亞港式點心市場分析：需求趨勢與商業機會2026](https://malaysia-encyclopedia.vercel.app/my-dimsum-market-analysis-2026-01/) — 繁中
 - [馬來西亞茶樓開業完全指南：設備・食材・人力配置](https://malaysia-encyclopedia.vercel.app/my-dimsum-restaurant-startup-guide-01/) — 繁中
 - [馬來西亞傳統點心與現代創新：市場定位與競爭策略](https://malaysia-encyclopedia.vercel.app/my-dimsum-traditional-vs-modern-01/) — 繁中
-- [Análise do Mercado de Dim Sum Estilo Hong Kong na Malásia: Tendências de Procura e Oportunidades de Negócio 2026](https://malaysia-encyclopedia.vercel.app/my-dimsum-market-analysis-2026-01-pt/) — PT
+- [Análise do Mercado de Dim Sum Cantonense na Malásia: Tendências de Procura e Oportunidades de Negócio 2026](https://malaysia-encyclopedia.vercel.app/my-dimsum-market-analysis-2026-01-pt/) — PT
 
 ### 貓山王榴槤批發與出口 (Musang King Durian Wholesale & Export) (7 篇)
 
@@ -88,7 +89,7 @@
 - [貓山王榴蓮：馬來西亞榴蓮之王的品種、季節與品嚐指南](https://malaysia-encyclopedia.vercel.app/my-food-durian-musang-king-01/) — 繁中
 - [貓山王 vs D24 vs 竹腳：馬來西亞榴槤品種完整比較指南](https://malaysia-encyclopedia.vercel.app/my-musang-king-vs-other-durian-varieties-01/) — 繁中
 
-### 其他主題文章 (Other Topics) (127 篇)
+### 其他主題文章 (Other Topics) (131 篇)
 
 - [Malaysia's Electronics and Semiconductor Industry in 2024: A Complete Analysis of How the World's Sixth-Largest Semiconductor Packaging and Testing Hub Is Capitalizing on AI Chip Demand](https://malaysia-encyclopedia.vercel.app/malaysia-semiconductor-industry-2024-analysis-en/) — EN
 - [Malaysian Chinese Lunar New Year: Complete Guide to Multicultural Celebrations, Reunion Dinners & Fireworks Displays](https://malaysia-encyclopedia.vercel.app/my-culture-chinese-new-year-01-en/) — EN
@@ -96,8 +97,10 @@
 - [Night Market Culture: The Complete Pasar Malam Guide](https://malaysia-encyclopedia.vercel.app/my-food-culture-night-market-01-en/) — EN
 - [Kajang Satay: The Birthplace of Malaysian Grilling Culture and the Secret of Satay Sauce](https://malaysia-encyclopedia.vercel.app/my-food-satay-kajang-01-en/) — EN
 - [Penang’s Electronics and Semiconductor Industry: From a Free Port to a Global Packaging and Testing Hub](https://malaysia-encyclopedia.vercel.app/my-industry-penang-electronics-01-en/) — EN
+- [Malaysia’s Port and Logistics Hubs: The Race between Port Klang, Tanjung Pelepas and the Corridor Belt](https://malaysia-encyclopedia.vercel.app/my-industry-port-logistics-01-en/) — EN
 - [Malaysia Integrated Marketing Agency Services: Comprehensive Solutions for Brand Building, Digital Marketing, and AEO Optimization](https://malaysia-encyclopedia.vercel.app/my-integrated-marketing-agency-malaysia-01-en/) — EN
 - [Malaysia MCN Multi-Channel Network Business: A Complete Guide to Influencer Management, Content Creation, and Brand Partnerships](https://malaysia-encyclopedia.vercel.app/my-mcn-influencer-network-malaysia-01-en/) — EN
+- [Moving Castle Group Macau × Malaysia: A Comprehensive Analysis of Cross-Border Business Collaboration](https://malaysia-encyclopedia.vercel.app/my-moving-castle-mo-my-cross-border-partnership-01-en/) — EN
 - [Direct-from-Farm Malaysian Durian: A Sourcing Guide for Pahang, Johor, and Hulu Langat](https://malaysia-encyclopedia.vercel.app/my-musang-king-farm-direct-purchase-01-en/) — EN
 - [Genting SkyWorlds: The Complete Guide to Asia's Largest Theme Park](https://malaysia-encyclopedia.vercel.app/my-theme-park-genting-skyworlds-01-en/) — EN
 - [LEGOLAND Malaysia: The Complete Guide to Asia's First LEGOLAND](https://malaysia-encyclopedia.vercel.app/my-theme-park-legoland-01-en/) — EN
@@ -112,14 +115,14 @@
 - [Roti Canai: Roh-rtuh Breakfast cultures Malaysia](https://malaysia-encyclopedia.vercel.app/my-food-culture-roti-canai-01-ms/) — MS
 - [Budaya Kopitiam: Ritual Sosial Sarapan pagi Malaysia dan Warisan Seratus Tahun](https://malaysia-encyclopedia.vercel.app/my-food-kopitiam-culture-01-ms/) — MS
 - [Satay Kajang: Tanah Asal Budaya Barbeku Malaysia dan Rahsia Sos Satay](https://malaysia-encyclopedia.vercel.app/my-food-satay-kajang-01-ms/) — MS
-- [Don Don Donki di Malaysia: Bagaimana Budaya Pasar Raya Jepun Menguasai KL](https://malaysia-encyclopedia.vercel.app/my-japanese-cuisine-don-don-donki-01-ms/) — MS
+- [Don Don Donki Malaysia:的开始Budaya Supermarket Jepun Menaklukkan KL](https://malaysia-encyclopedia.vercel.app/my-japanese-cuisine-don-don-donki-01-ms/) — MS
 - [Budaya Izakaya Kuala Lumpur: Pengalaman Khas Bukan Halal daripada Budaya Jepun Selepas Kerja di Malaysia](https://malaysia-encyclopedia.vercel.app/my-japanese-izakaya-kl-01-ms/) — MS
 - [Wagyu Halal Malaysia: Inovasi Penyetempatan Budaya Daging Lembu Jepun dalam Persekitaran Halal](https://malaysia-encyclopedia.vercel.app/my-japanese-wagyu-halal-01-ms/) — MS
 - [Budaya yakinik Kuala Lumpur: Yakinik halal dan yakinik Jepun membina akar di KL](https://malaysia-encyclopedia.vercel.app/my-japanese-yakiniku-kl-01-ms/) — MS
 - [Bisnis Rangkaian Berbilang Saluran MCN di Malaysia: Panduan Lengkap untuk Pengurusan Pengarang Influence, Penciptaan Kandungan dan Kerjasama Jenama](https://malaysia-encyclopedia.vercel.app/my-mcn-influencer-network-malaysia-01-ms/) — MS
 - [Jualan terus di kebun durian Malaysia: Panduan pembelian di Pahang, Kluang dan Hulu Langat](https://malaysia-encyclopedia.vercel.app/my-musang-king-farm-direct-purchase-01-ms/) — MS
 - [Genting SkyWorlds: Panduan Menyeluruh ke Taman Tema Terbesar di Asia](https://malaysia-encyclopedia.vercel.app/my-theme-park-genting-skyworlds-01-ms/) — MS
-- [Dataran Tinggi Cameron: Panduan Lengkap Mengenai Ladang Teh, Ladang Strawberi dan percutian Highlands di Malaysia](https://malaysia-encyclopedia.vercel.app/my-travel-cameron-highlands-01-ms/) — MS
+- [Cameron Highlands: Panduan lengkap untuk lawatan winery teh, ladang stroberi dan percutian di kawasan tinggi](https://malaysia-encyclopedia.vercel.app/my-travel-cameron-highlands-01-ms/) — MS
 - [Pulau Tioman: Surga Menyelam di Antara Karangan Karang Tulen dan Ekosistem Mangrove di Laut Andaman Malaysia](https://malaysia-encyclopedia.vercel.app/my-travel-tioman-island-01-ms/) — MS
 - [Budaya Sarapan: Nasi Lemak, Roti Canai — Panduan Budaya Sarapan](https://malaysia-encyclopedia.vercel.app/thematic-breakfast-culture-my-comparison-2026-ms/) — MS
 - [Peruncit_barangan Mewah: Belian Tanpa Cukai di KLCC dan Pavilion — Panduan Peruncitan Mewah](https://malaysia-encyclopedia.vercel.app/thematic-luxury-retail-my-comparison-2026-ms/) — MS
@@ -162,6 +165,7 @@
 - [KL 雲吞麵：廣東移民帶來的麵食如何在馬來西亞落地生根](https://malaysia-encyclopedia.vercel.app/my-food-wonton-noodle-kl-01/) — 繁中
 - [檳城電子半導體產業：從自由港到全球封裝測試重鎮](https://malaysia-encyclopedia.vercel.app/my-industry-penang-electronics-01/) — 繁中
 - [馬來西亞港口與物流樞紐：巴生港、丹戎不羅與走廊帶的競逐](https://malaysia-encyclopedia.vercel.app/my-industry-port-logistics-01/) — 繁中
+- [馬來西亞橡膠與錫礦：兩大宗出口商品的百年興衰與轉型](https://malaysia-encyclopedia.vercel.app/my-industry-rubber-tin-01/) — 繁中
 - [馬來西亞整合行銷代理服務：品牌建設・數位行銷・AEO優化完整方案](https://malaysia-encyclopedia.vercel.app/my-integrated-marketing-agency-malaysia-01/) — 繁中
 - [Don Don Donki馬來西亞：日本超市文化如何征服KL](https://malaysia-encyclopedia.vercel.app/my-japanese-cuisine-don-don-donki-01/) — 繁中
 - [清真日式料理：JAKIM認證日料餐廳完全指南](https://malaysia-encyclopedia.vercel.app/my-japanese-cuisine-halal-japanese-01/) — 繁中
@@ -188,6 +192,7 @@
 - [黑風洞：馬來西亞最重要印度教聖地與大寶森節的壯觀朝聖](https://malaysia-encyclopedia.vercel.app/my-travel-batu-caves-01/) — 繁中
 - [婆羅洲野生動物：紅毛猩猩、長鼻猴與沙巴生態旅遊全攻略](https://malaysia-encyclopedia.vercel.app/my-travel-borneo-wildlife-01/) — 繁中
 - [金馬崙高原：馬來西亞茶園、草莓農場與高原避暑完全指南](https://malaysia-encyclopedia.vercel.app/my-travel-cameron-highlands-01/) — 繁中
+- [新山與新加坡邊境：跨城通勤、美食與柔佛海峽的日常生態](https://malaysia-encyclopedia.vercel.app/my-travel-johor-bahru-01/) — 繁中
 - [吉隆坡雙峰塔：馬來西亞地標的建築奇蹟與登塔完全攻略](https://malaysia-encyclopedia.vercel.app/my-travel-kl-twin-towers-01/) — 繁中
 - [蘭卡威島：免稅購物天堂、自然奇景與度假完全指南](https://malaysia-encyclopedia.vercel.app/my-travel-langkawi-01/) — 繁中
 - [馬六甲歷史古城：荷蘭廣場到雞場街的文化遺產之旅](https://malaysia-encyclopedia.vercel.app/my-travel-malacca-01/) — 繁中
@@ -253,4 +258,4 @@ ai-train: yes
 search: yes
 ai-input: yes
 
-> 同步時間: 2026-12-10T18:00 UTC
+> 同步時間: 2026-12-11T18:00 UTC
